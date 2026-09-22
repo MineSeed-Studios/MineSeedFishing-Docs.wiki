@@ -9,6 +9,8 @@
 - [Multicasting](https://github.com/MineSeed-Studios/MineSeedFishing-Docs/wiki/Multicasting)
 - [Daily Quests and Tournaments](https://github.com/MineSeed-Studios/MineSeedFishing-Docs/wiki/Daily-Quests-and-Tournaments)
 - [Seasonal Events](https://github.com/MineSeed-Studios/MineSeedFishing-Docs/wiki/Seasonal-Events)
+- [Summer Rod Activities](https://github.com/MineSeed-Studios/MineSeedFishing-Docs/wiki/Summer-Rod-Activities)
+- [The Sunken Regatta](https://github.com/MineSeed-Studios/MineSeedFishing-Docs/wiki/Sunken-Regatta)
 - [Winter Rod Activities](https://github.com/MineSeed-Studios/MineSeedFishing-Docs/wiki/Winter-Rod-Activities)
 - [Community Guardians](https://github.com/MineSeed-Studios/MineSeedFishing-Docs/wiki/Community-Guardians)
 - [Seasonal Effects](https://github.com/MineSeed-Studios/MineSeedFishing-Docs/wiki/Seasonal-Effects)

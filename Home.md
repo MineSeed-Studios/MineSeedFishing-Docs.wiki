@@ -4,7 +4,7 @@ From quiet rivers to the lava pools of the Nether and the open void beneath End 
 
 **Start with `/fish` or `/fishing`.** Both commands open **Angler’s Haven**, your fishing dashboard, and work interchangeably for every command in this guide. `/msfish` is another alias.
 
-This guide describes version **1.4.2 with its default settings**. The server can change prices, rewards, recipes, dates, requirements, and available features. Check the live menus for the settings currently in use. Daily resets and seasonal dates default to **US/Eastern**, automatically following Eastern Standard Time and Eastern Daylight Time. Fish that require day, night, or particular weather follow the **Minecraft world’s conditions**.
+This guide describes version **1.5.0 with its default settings**. The server can change prices, rewards, recipes, dates, requirements, and available features. Check the live menus for the settings currently in use. Daily resets and seasonal dates default to **US/Eastern**, automatically following Eastern Standard Time and Eastern Daylight Time. Fish that require day, night, or particular weather follow the **Minecraft world’s conditions**.
 
 ## Explore the guide
 
@@ -18,10 +18,12 @@ This guide describes version **1.4.2 with its default settings**. The server can
 | [Augments](https://github.com/MineSeed-Studios/MineSeedFishing-Docs/wiki/Augments) | All standard and seasonal augment effects. |
 | [Multicasting](https://github.com/MineSeed-Studios/MineSeedFishing-Docs/wiki/Multicasting) | Extra lines, independent bites, and how to reel them in. |
 | [Daily Quests and Tournaments](https://github.com/MineSeed-Studios/MineSeedFishing-Docs/wiki/Daily-Quests-and-Tournaments) | Daily goals, contest scoring, prizes, and claim deadlines. |
-| [Seasonal Events](https://github.com/MineSeed-Studios/MineSeedFishing-Docs/wiki/Seasonal-Events) | Haunted Tides, Winter’s Wake, Blooming Tides, and discovery. |
+| [Seasonal Events](https://github.com/MineSeed-Studios/MineSeedFishing-Docs/wiki/Seasonal-Events) | Haunted Tides, Winter’s Wake, Blooming Tides, Sunken Solstice and discovery. |
+| [Summer Rod Activities](https://github.com/MineSeed-Studios/MineSeedFishing-Docs/wiki/Summer-Rod-Activities) | Siren choices, private storms, oysters, spectrum boosts and bottled voyages. |
+| [The Sunken Regatta](https://github.com/MineSeed-Studios/MineSeedFishing-Docs/wiki/Sunken-Regatta) | Restore the summer vessel together, unlock species and claim a seasonal reward. |
 | [Winter Rod Activities](https://github.com/MineSeed-Studios/MineSeedFishing-Docs/wiki/Winter-Rod-Activities) | Constellations, wagers, toy recipes, and cooperative relays. |
 | [Community Guardians](https://github.com/MineSeed-Studios/MineSeedFishing-Docs/wiki/Community-Guardians) | Contribute catches, break bindings, and earn shared rewards. |
-| [Seasonal Effects](https://github.com/MineSeed-Studios/MineSeedFishing-Docs/wiki/Seasonal-Effects) | Spooky rings, snowflakes, and spring petals. |
+| [Seasonal Effects](https://github.com/MineSeed-Studios/MineSeedFishing-Docs/wiki/Seasonal-Effects) | Spooky rings, snowflakes, spring petals and summer sparks. |
 | [Biome Disruption](https://github.com/MineSeed-Studios/MineSeedFishing-Docs/wiki/Biome-Disruption) | Create a temporary zone for water fish from other biomes. |
 | [Coin Exchange](https://github.com/MineSeed-Studios/MineSeedFishing-Docs/wiki/Coin-Exchange) | Convert fishing coins into Essentials server money. |
 | [Special Crate Rods](https://github.com/MineSeed-Studios/MineSeedFishing-Docs/wiki/Special-Crate-Rods) | Bonus catches, rod progression, and automatic Recast. |
