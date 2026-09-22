@@ -1,0 +1,11 @@
+# Seasonal Effects
+
+> Based on MineSeedFishing 1.4.2 defaults. Check the server’s menus for customized requirements, prices, and rewards. Calendar dates use US/Eastern by default.
+
+Usable seasonal augments add atmosphere around your fishing spot: a spooky purple ring for Halloween, drifting snowflakes for winter, and cherry petals for spring, with matching sounds. These effects can continue year-round with augments you already own.
+
+By default, only the angler sees their augment effects. If several seasonal styles are equipped, one matching style is shown. These are visual effects around the line; they do not change water blocks, biome colors, or terrain.
+
+---
+
+[Wiki home](https://github.com/MineSeed-Studios/MineSeedFishing-Docs/wiki/Home) · [Previous: Community Guardians](https://github.com/MineSeed-Studios/MineSeedFishing-Docs/wiki/Community-Guardians) · [Next: Biome Disruption](https://github.com/MineSeed-Studios/MineSeedFishing-Docs/wiki/Biome-Disruption)
