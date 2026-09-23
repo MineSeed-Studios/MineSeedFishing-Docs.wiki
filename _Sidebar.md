@@ -4,6 +4,7 @@
 - [Fishing Settings](https://github.com/MineSeed-Studios/MineSeedFishing-Docs/wiki/Fishing-Settings)
 - [Fish and Collection](https://github.com/MineSeed-Studios/MineSeedFishing-Docs/wiki/Fish-and-Collection)
 - [Your Creel](https://github.com/MineSeed-Studios/MineSeedFishing-Docs/wiki/Your-Creel)
+- [Fishing Loot and mcMMO](https://github.com/MineSeed-Studios/MineSeedFishing-Docs/wiki/Fishing-Loot)
 - [Levels and Upgrades](https://github.com/MineSeed-Studios/MineSeedFishing-Docs/wiki/Levels-and-Upgrades)
 - [Rod Workshop](https://github.com/MineSeed-Studios/MineSeedFishing-Docs/wiki/Rod-Workshop)
 - [Augments](https://github.com/MineSeed-Studios/MineSeedFishing-Docs/wiki/Augments)

@@ -1,6 +1,6 @@
 # Your Creel
 
-> Based on MineSeedFishing 1.7.0 defaults. Check the server’s menus for customized requirements, prices, and rewards. Calendar dates use US/Eastern by default.
+> Based on MineSeedFishing 1.8.0 defaults. Check the server’s menus for customized requirements, prices, and rewards. Calendar dates use US/Eastern by default.
 
 Your creel starts with space for **100 fish**. `/fish bag` groups catches by species and displays their quantities, largest lengths, and combined value. Your saved catches remain through logout and server restarts. A full creel prevents further custom fishing until you make room.
 
@@ -41,4 +41,4 @@ If a server crash interrupts a transfer, contact staff rather than trying to cop
 
 ---
 
-[Wiki home](https://github.com/MineSeed-Studios/MineSeedFishing-Docs/wiki/Home) · [Previous: Fish and Collection](https://github.com/MineSeed-Studios/MineSeedFishing-Docs/wiki/Fish-and-Collection) · [Next: Levels and Upgrades](https://github.com/MineSeed-Studios/MineSeedFishing-Docs/wiki/Levels-and-Upgrades)
+[Wiki home](https://github.com/MineSeed-Studios/MineSeedFishing-Docs/wiki/Home) · [Previous: Fish and Collection](https://github.com/MineSeed-Studios/MineSeedFishing-Docs/wiki/Fish-and-Collection) · [Next: Fishing Loot and mcMMO](https://github.com/MineSeed-Studios/MineSeedFishing-Docs/wiki/Fishing-Loot)
