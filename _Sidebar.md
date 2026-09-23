@@ -1,6 +1,7 @@
 **[MineSeedFishing](https://github.com/MineSeed-Studios/MineSeedFishing-Docs/wiki/Home)**
 
 - [Getting Started](https://github.com/MineSeed-Studios/MineSeedFishing-Docs/wiki/Getting-Started)
+- [Fishing Settings](https://github.com/MineSeed-Studios/MineSeedFishing-Docs/wiki/Fishing-Settings)
 - [Fish and Collection](https://github.com/MineSeed-Studios/MineSeedFishing-Docs/wiki/Fish-and-Collection)
 - [Your Creel](https://github.com/MineSeed-Studios/MineSeedFishing-Docs/wiki/Your-Creel)
 - [Levels and Upgrades](https://github.com/MineSeed-Studios/MineSeedFishing-Docs/wiki/Levels-and-Upgrades)

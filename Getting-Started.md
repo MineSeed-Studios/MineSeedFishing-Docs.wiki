@@ -1,6 +1,6 @@
 # Getting Started
 
-> Based on MineSeedFishing 1.6.0 defaults. Check the server’s menus for customized requirements, prices, and rewards. Calendar dates use US/Eastern by default.
+> Based on MineSeedFishing 1.7.0 defaults. Check the server’s menus for customized requirements, prices, and rewards. Calendar dates use US/Eastern by default.
 
 ## Your first fishing trip
 
@@ -41,4 +41,4 @@ Keep the same rod held while fishing. Opening an inventory menu, switching or dr
 
 ---
 
-[Wiki home](https://github.com/MineSeed-Studios/MineSeedFishing-Docs/wiki/Home) · [Next: Fish and Collection](https://github.com/MineSeed-Studios/MineSeedFishing-Docs/wiki/Fish-and-Collection)
+[Wiki home](https://github.com/MineSeed-Studios/MineSeedFishing-Docs/wiki/Home) · [Next: Fishing Settings](https://github.com/MineSeed-Studios/MineSeedFishing-Docs/wiki/Fishing-Settings)
